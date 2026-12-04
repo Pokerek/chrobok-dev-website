@@ -4,13 +4,7 @@ import { CV_LABEL, CV_PATH, EMAIL } from 'constants/contact.constants';
 import Link from 'ui/base/link/Link.astro';
 import Section from 'ui/base/section/Section.astro';
 
-/*
- * The <img> needs a src the browser will never fetch: `display: none` does not prevent a
- * download, so a plain <img> hidden below md still costs phones the full asset. The artwork
- * therefore hangs off a <source> whose media query fails below 768px, leaving this 1x1 GIF —
- * inline, so zero requests — as the fallback nobody ever sees.
- */
-const TRANSPARENT_PIXEL = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
+import { TRANSPARENT_PIXEL } from './hero.constants';
 ---
 
 <Section id="hero" class="flex min-h-[calc(100svh_-_theme(spacing.header))] flex-col justify-center">
