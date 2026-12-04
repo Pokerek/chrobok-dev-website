@@ -71,8 +71,10 @@ dashboard instead of pasting the URL.
 - **`development` is intentionally unprotected.** Required status checks are attached there by roadmap
   item F-03 (`inspection-gate`). Declaring required checks before the workflows exist would block every
   PR indefinitely — GitHub waits forever on a check name that never reports.
-- **No `.github/workflows/` and no `vercel.json`.** Vercel infers the framework from `astro` and the
-  package manager from `yarn.lock`. Server-side PR gating is F-03's job, not something to add ad hoc.
+- **One workflow, `.github/workflows/inspect.yml`, and no `vercel.json`.** Its `ci` job runs `yarn lint`
+  on pull requests into `development` only; nothing runs on a push. Vercel infers the framework from
+  `astro` and the package manager from `yarn.lock`. Server-side PR gating is F-03's job, not something
+  to add ad hoc.
 
 ## Local gates
 
