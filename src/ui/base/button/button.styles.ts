@@ -5,9 +5,9 @@ export const buttonStyles = cva(
   {
     variants: {
       variant: {
-        default: 'border border-border-default bg-element-bg text-text-primary hover:bg-hover-bg',
+        default: 'border border-border-default bg-element-bg text-ink hover:bg-hover-bg',
         outline: 'border border-border-default bg-transparent hover:bg-element-bg',
-        link: 'text-text-primary underline-offset-4 hover:underline',
+        link: 'text-ink underline-offset-4 hover:underline',
       },
       size: {
         default: 'min-h-10 px-6 py-2',
