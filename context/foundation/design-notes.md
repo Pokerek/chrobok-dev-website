@@ -44,8 +44,8 @@ Origin: Notion "🌐 Strona chrobok.dev" (2026-01). Already implemented in
 |---|---|---|
 | `page-bg` | `#FAFAFA` | Page background (applied on `<body>`) |
 | `element-bg` | `#F0F0F0` | Cards, buttons, tags |
-| `text-primary` | `#000000` | Body and headings |
-| `text-secondary` | `#333333` | Supporting copy |
+| `ink` | `#000000` | Body and headings |
+| `ink-muted` | `#333333` | Supporting copy |
 | `border-default` | `#000000` | All borders |
 | `hover-bg` | `#E8E8E8` | Hover state on interactive surfaces |
 
