@@ -18,8 +18,8 @@ export default {
       colors: {
         'page-bg': '#FAFAFA',
         'element-bg': '#F0F0F0',
-        'text-primary': '#000000',
-        'text-secondary': '#333333',
+        ink: '#000000',
+        'ink-muted': '#333333',
         'border-default': '#000000',
         'hover-bg': '#E8E8E8',
         'focus-ring': '#000000',

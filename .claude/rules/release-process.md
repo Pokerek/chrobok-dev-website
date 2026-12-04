@@ -69,10 +69,12 @@ dashboard instead of pasting the URL.
 - **`yarn build` runs `astro check` before `astro build`.** A type error fails the Vercel deploy instead
   of shipping. Do not "simplify" the `build` script by dropping `astro check`.
 - **`development` is intentionally unprotected.** Required status checks are attached there by roadmap
-  item F-03 (`inspection-gate`). Declaring required checks before the workflows exist would block every
-  PR indefinitely — GitHub waits forever on a check name that never reports.
-- **No `.github/workflows/` and no `vercel.json`.** Vercel infers the framework from `astro` and the
-  package manager from `yarn.lock`. Server-side PR gating is F-03's job, not something to add ad hoc.
+  item F-03 (`inspection-gate`). Declaring a required check before a workflow reports it would block
+  every PR indefinitely — GitHub waits forever on a check name that never reports.
+- **One workflow, `.github/workflows/inspect.yml`, and no `vercel.json`.** Its `ci` job runs `yarn lint`
+  on pull requests into `development` only; nothing runs on a push. Vercel infers the framework from
+  `astro` and the package manager from `yarn.lock`. Making `ci` a required check is F-03's job, not
+  something to add ad hoc.
 
 ## Local gates
 

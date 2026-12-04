@@ -14,7 +14,7 @@ import { SKILL_CATEGORIES, TIER_LEGEND, TIER_VARIANT } from './skills.constants'
         TIER_LEGEND.map((entry) => (
           <div class="space-y-tight">
             <dt class={tagStyles({ variant: TIER_VARIANT[entry.tier] })}>{entry.label}</dt>
-            <dd class="text-sm text-text-secondary">{entry.meaning}</dd>
+            <dd class="text-sm text-ink-muted">{entry.meaning}</dd>
           </div>
         ))
       }
@@ -26,7 +26,7 @@ import { SKILL_CATEGORIES, TIER_LEGEND, TIER_VARIANT } from './skills.constants'
       {
         SKILL_CATEGORIES.map((category) => (
           <div class="space-y-tight">
-            <p id={category.id} class="text-text-secondary">
+            <p id={category.id} class="text-ink-muted">
               {category.caption}
             </p>
             <ul role="list" aria-labelledby={category.id} class="flex flex-wrap gap-tight">

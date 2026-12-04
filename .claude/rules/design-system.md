@@ -16,8 +16,8 @@ Tokens are configured in `tailwind.config.mjs` (colors, fonts, spacing) and `src
   (`font-body`). This pair is the frozen v1 typography contract — do not swap it while building sections.
   Ramaraja is a single-weight display serif: never put `font-bold` (or any weight utility) on
   `font-heading`, or the browser renders synthetic bold.
-- **Colors**: token names only — `page-bg`, `element-bg`, `hover-bg`, `text-primary`, `text-secondary`,
-  `border-default`, `focus-ring` (used as `bg-page-bg`, `text-text-primary`, `border-border-default`, …).
+- **Colors**: token names only — `page-bg`, `element-bg`, `hover-bg`, `ink`, `ink-muted`,
+  `border-default`, `focus-ring` (used as `bg-page-bg`, `text-ink`, `border-border-default`, …).
 - **Border radius**: **every** named radius resolves to `0` — `rounded`, `rounded-md`, `rounded-lg`,
   `rounded-full` are all square. Corners are never rounded in v1; don't reintroduce a rounded value.
 - **Spacing**: token scale — `p-card`, `gap-grid`, `space-y-element`, `space-y-tight`/`gap-tight`,

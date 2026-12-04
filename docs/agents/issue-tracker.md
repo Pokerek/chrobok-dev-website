@@ -47,6 +47,7 @@ The `ci` check is the job of that name in `.github/workflows/inspect.yml`, on ev
 ## Production
 
 - **Production URL:** `https://www.chrobok.dev`. `main` is the Vercel Production Branch (`.claude/rules/release-process.md`).
+- **Release check:** none. `ci` (`.github/workflows/inspect.yml`) runs only on pull requests into `development`, so the release point, the squash commit on `development`, has no check run. Vercel posts a commit status, not a check run.
 
 ## Preview
 

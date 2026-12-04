@@ -52,7 +52,7 @@
   }
 
   body {
-    @apply font-body text-text-primary;
+    @apply font-body text-ink;
     letter-spacing: 0;
     line-height: 1.7;
   }
