@@ -42,7 +42,6 @@ The `ci` check is the job of that name in `.github/workflows/inspect.yml`, on ev
 ## Repo
 
 - **GitHub repo:** `Pokerek/chrobok-dev-website`.
-- **Billing account:** `Pokerek`, the user that owns the repo and pays for its Actions minutes.
 
 ## Production
 
