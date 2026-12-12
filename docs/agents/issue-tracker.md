@@ -12,7 +12,7 @@ Issues, plans and review criteria live in **Linear**, the single source of truth
 - **Project:** `chrobok-dev-website`.
 - **Flow project:** team **Chrobok-dev**, project `Dev flow skills`.
 - **Workflow states:** Backlog → Todo → In Progress → In Review → Testing → Done (+ Canceled, Duplicate). No cycles. `Testing` is type _started_, created by hand in Team settings → Issue statuses (`https://linear.app/chrobok-dev/settings/teams/CHR/statuses`). The team is shared with poland-trail, so these are the same states.
-- **Pull request automations** (Team settings → Automations, `https://linear.app/chrobok-dev/settings/teams/CHR/workflow`): "On PR merge" stays on **No action**. The PR-open and review automations stay on.
+- **Pull request automations** (Team settings → Automations, `https://linear.app/chrobok-dev/settings/teams/CHR/workflow`): "On PR merge" moves the issue to **Testing**. The PR-open and review automations stay on.
 - **Parent auto-close:** on, on the same automations page.
 
 ## Labels
