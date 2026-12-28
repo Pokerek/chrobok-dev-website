@@ -10,7 +10,6 @@ Issues, plans and review criteria live in **Linear**, the single source of truth
 
 - **Workspace / team:** `chrobok-dev` / **Chrobok-dev** (key `CHR`, so issues are `CHR-<n>`).
 - **Project:** `chrobok-dev-website`.
-- **Flow project:** team **Chrobok-dev**, project `Dev flow skills`.
 - **Workflow states:** Backlog → Todo → In Progress → In Review → Testing → Done (+ Canceled, Duplicate). No cycles. `Testing` is type _started_, created by hand in Team settings → Issue statuses (`https://linear.app/chrobok-dev/settings/teams/CHR/statuses`). The team is shared with poland-trail, so these are the same states.
 - **Pull request automations** (Team settings → Automations, `https://linear.app/chrobok-dev/settings/teams/CHR/workflow`): "On PR merge" moves the issue to **Testing**. The PR-open and review automations stay on.
 - **Parent auto-close:** on, on the same automations page.
@@ -25,7 +24,7 @@ Every open issue holds exactly one `actor` label, which never changes. What each
 - `grilling`: a decision settled in words.
 - `prototype`: look-and-feel the user must see.
 - `manual`: hands-on work outside the code: Vercel or GitHub dashboards, DNS, accounts.
-- `content`: site copy whose source is the career vault (`~/Documents/GitHub/priv/pokerek_mind/programista/kariera/`). The user settles the wording in a session in that vault; an `agent` issue then puts it on the page.
+- `content`: site copy whose source is the career vault (`~/Documents/GitHub/priv/pokerek_mind/firma/kariera/`). The user settles the wording in a session in that vault; an `agent` issue then puts it on the page.
 
 Work that needs both the user and an agent is two issues: the session issue `blocks` the `agent` issue.
 
