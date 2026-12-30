@@ -88,6 +88,11 @@ The site has no preview spec suite, no accounts and no database, and Vercel post
 
 `.github/**`, `.husky/**`, `astro.config.mjs`, `package.json`, `yarn.lock`, `.nvmrc`, `src/middleware/**`, `src/pages/api/**`.
 
+## Changelog
+
+- **Folder:** `changelog`
+- **Language:** English
+
 ## Pull requests as a request surface
 
 **PRs as a request surface: no.** GitHub PRs are the code-review surface for work already tracked in Linear, not an intake queue.
